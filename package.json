@@ -1,0 +1,8 @@
+{
+  "name": "icici-bank-risk-analysis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Builds the PowerPoint risk report from the Excel model",
+  "scripts": { "deck": "node scripts/build_deck.js && python scripts/fixzip.py report/ICICI_Bank_Risk_Analysis_Report.pptx" },
+  "dependencies": { "pptxgenjs": "3.12.0" }
+}

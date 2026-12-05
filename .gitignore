@@ -1,0 +1,16 @@
+# raw market data (download with scripts/fetch_prices.py)
+data/
+
+# generated intermediates
+build/
+node_modules/
+package-lock.json
+*.log
+*.tmp
+__pycache__/
+
+# brand assets are not redistributed
+assets/icici-logo*
+
+# Office lock files
+~$*
